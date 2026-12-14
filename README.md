@@ -21,7 +21,8 @@ numerically, or bit-exact comparisons run on each push.
 | 10 | Software-defined radio | Vehicle-to-vehicle data link between two ADALM-PLUTO radios: DBPSK, Barker-13 sync, CRC-32, frequency-offset correction | [pluto-v2v-link](https://github.com/VedaMahi321/pluto-v2v-link) |
 | 11 | System simulation | City-scale study on a real Mangaluru map: forward radar alone vs radar plus C-V2X sidelink, with a MAC-layer model | [mangaluru-v2x-sim](https://github.com/VedaMahi321/mangaluru-v2x-sim) |
 | 12 | Field system | Radar-camera warning system for motorcycles: TI 77 GHz radar, camera, Raspberry Pi 5 on a Royal Enfield Himalayan; more than ten road sessions including highway and night; warning only (SAE Level 0). Shown at India Mobile Congress 2026 (IMC Premier, Top 108) | code not public |
-| 13 | Current research | Radar perception quality as a base for sensing applications, and 6G integrated sensing and communication | in progress |
+| 13 | Theory, proved and checked | CFAR false-alarm laws, Swerling detection, Cramér-Rao bounds for range, Doppler and angle, EKF consistency (NEES/NIS), water-filling and MIMO capacity, ARQ, Erlang B: each derived, then checked against simulation | [derivations-verified](https://github.com/VedaMahi321/derivations-verified) |
+| 14 | Current research | Radar perception quality as a base for sensing applications, and 6G integrated sensing and communication | in progress |
 
 ## Education
 
