@@ -1,29 +1,31 @@
 # Veda Prakash Mohanarangan
 
 M.Tech, Signal Processing and Machine Learning, NITK Surathkal (guide: Dr. B. S. Raghavendra).
-I work on radar perception and 6G integrated sensing and communication (ISAC), and I like problems where the maths has to survive real hardware.
+I build sensing systems, radar and wireless, and test them on real hardware. Every public repo
+here checks itself: tests or bit-exact comparisons run on each push.
 
-### Current work
-- **Motorcycle radar-camera warning system.** TI 77 GHz mmWave radar, a camera and a Raspberry Pi 5 on a Royal Enfield Himalayan. Live rider page, 10 Hz radar logging with synced video, more than ten road sessions including highway and night. Warning only (SAE Level 0).
-- **Radar bring-up.** IWR1843BOOST and AWRL1432BOOST-BSD: firmware flashing, UART/TLV parsing, board reset and recovery.
-- **SDR link.** Bench vehicle-to-vehicle link between two ADALM-PLUTO radios (DBPSK, Barker preamble, CRC-32).
-- **NR / 6G simulation.** OFDM sensing, LDPC BLER, estimators against the Cramér-Rao bound.
-- **FPGA.** RIS beam-steering controller on an Artix-7 (Cmod A7), checked bit-exact on the board against a Python model.
+## From the basics to now
 
-### Public projects
-| Repo | What it is |
-|---|---|
-| [signal-processing-from-scratch](https://github.com/VedaMahi321/signal-processing-from-scratch) | 17 self-checking DSP topics, FFT to FMCW radar, CFAR, MUSIC, OFDM, Kalman, LMS/RLS, CFO, CRLB (Python + MATLAB) |
-| [pluto-v2v-link](https://github.com/VedaMahi321/pluto-v2v-link) | Two-node V2V data link on ADALM-PLUTO SDRs (Python) |
-| [mangaluru-v2x-sim](https://github.com/VedaMahi321/mangaluru-v2x-sim) | City-scale radar vs V2X conflict-warning simulation (MATLAB) |
-| [SpectralSentinel](https://github.com/VedaMahi321/SpectralSentinel) | Hyperspectral band selection and target detection (MATLAB) |
+| Level | Area | What I built | Where |
+|---|---|---|---|
+| 1 | Embedded basics | Arduino and IoT projects in my B.E.: saline-level monitor, greenhouse controller, IoT 3D printer | B.E. projects |
+| 2 | Sensors and instrumentation | Geiger-Müller radiation meter; CanSat-style satellite prototype for atmospheric data | B.E. projects |
+| 3 | Flight hardware | GPS trail tracker on a MultiWii flight controller; drone flight-controller work at Iniciotek | Iniciotek, B.E. |
+| 4 | Biosignals | EEG-controlled prosthetic hand, Tamil Nadu SIP 2022 finalist | SIP 2022 |
+| 5 | Image processing | Rotation and registration, spatial filters, Wiener restoration, CT back-projection; hyperspectral band selection | [HW1](https://github.com/VedaMahi321/MTech-SPML-Homework1-ImageRotation) · [HW2](https://github.com/VedaMahi321/MTech-SPML-Homework2-ImageProcessing_HW2_Filters) · [HW4](https://github.com/VedaMahi321/mtech-spml-image-processing-homework4) · [SpectralSentinel](https://github.com/VedaMahi321/SpectralSentinel) |
+| 6 | DSP foundations | 17 topics from sampling and the FFT to CFAR, MUSIC, OFDM, Kalman, LMS/RLS and the CRLB, in Python and MATLAB, each with numeric checks | [signal-processing-from-scratch](https://github.com/VedaMahi321/signal-processing-from-scratch) |
+| 7 | DSP in hardware | FIR, pipelined CORDIC and NCO in Verilog, bit-exact against Python models, placed and routed on an Artix-7 | [verilog-dsp-cores](https://github.com/VedaMahi321/verilog-dsp-cores) |
+| 8 | Radar signal processing | 77 GHz TDM-MIMO FMCW chain: ADC cube, range-Doppler, 2-D CFAR, angle with motion compensation, Kalman tracking | [fmcw-radar-pipeline](https://github.com/VedaMahi321/fmcw-radar-pipeline) |
+| 9 | Software-defined radio | Vehicle-to-vehicle data link between two ADALM-PLUTO radios: DBPSK, Barker-13 sync, CRC-32, frequency-offset correction | [pluto-v2v-link](https://github.com/VedaMahi321/pluto-v2v-link) |
+| 10 | System simulation | City-scale study on a real Mangaluru map: forward radar alone vs radar plus C-V2X sidelink, with a MAC-layer model | [mangaluru-v2x-sim](https://github.com/VedaMahi321/mangaluru-v2x-sim) |
+| 11 | Field system | Radar-camera warning system for motorcycles: TI 77 GHz radar, camera, Raspberry Pi 5 on a Royal Enfield Himalayan; more than ten road sessions including highway and night; warning only (SAE Level 0). Shown at India Mobile Congress 2026 (IMC Premier, Top 108) | code not public |
+| 12 | Current research | Radar perception quality as a base for sensing applications, and 6G integrated sensing and communication | in progress |
 
-Shown at India Mobile Congress 2026 (IMC Premier, Top 108).
+## Tools
 
-### Tools
-Python · MATLAB · C · Verilog · Vivado · SDR (ADALM-PLUTO) · TI mmWave · Raspberry Pi · LaTeX
+Python (NumPy, SciPy, pytest) · MATLAB (5G, Radar, Automated Driving toolboxes) · Verilog · Vivado · Icarus ·
+ADALM-PLUTO / pyadi-iio · TI mmWave (IWR1843, AWRL1432) · Raspberry Pi · Linux · LaTeX · Git and GitHub Actions
 
-### Contact
-[LinkedIn](https://www.linkedin.com/in/veda-prakash-mohanarangan/)
+## Contact
 
-<sub>The radar project code is not public yet.</sub>
+[LinkedIn](https://www.linkedin.com/in/veda-prakash-mohanarangan/) · [Portfolio](https://vedamahi321.wixsite.com/my-site-16)
