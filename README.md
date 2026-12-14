@@ -10,6 +10,13 @@ I work on radar perception and 6G integrated sensing and communication (ISAC), a
 - **NR / 6G simulation.** OFDM sensing, LDPC BLER, estimators against the Cramér-Rao bound.
 - **FPGA.** RIS beam-steering controller on an Artix-7 (Cmod A7), checked bit-exact on the board against a Python model.
 
+### Public projects
+| Repo | What it is |
+|---|---|
+| [pluto-v2v-link](https://github.com/VedaMahi321/pluto-v2v-link) | Two-node V2V data link on ADALM-PLUTO SDRs (Python) |
+| [mangaluru-v2x-sim](https://github.com/VedaMahi321/mangaluru-v2x-sim) | City-scale radar vs V2X conflict-warning simulation (MATLAB) |
+| [SpectralSentinel](https://github.com/VedaMahi321/SpectralSentinel) | Hyperspectral band selection and target detection (MATLAB) |
+
 Shown at India Mobile Congress 2026 (IMC Premier, Top 108).
 
 ### Tools
