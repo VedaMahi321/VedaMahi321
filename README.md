@@ -22,8 +22,8 @@ numerically, or bit-exact comparisons run on each push.
 | 11 | System simulation | City-scale study on a real Mangaluru map: forward radar alone vs radar plus C-V2X sidelink, with a MAC-layer model | [mangaluru-v2x-sim](https://github.com/VedaMahi321/mangaluru-v2x-sim) |
 | 12 | Field system | Radar-camera warning system for motorcycles: TI 77 GHz radar, camera, Raspberry Pi 5 on a Royal Enfield Himalayan; more than ten road sessions including highway and night; warning only (SAE Level 0). Shown at India Mobile Congress 2026 (IMC Premier, Top 108) | code not public |
 | 13 | Theory, proved and checked | CFAR false-alarm laws, Swerling detection, Cramér-Rao bounds for range, Doppler and angle, EKF consistency (NEES/NIS), water-filling and MIMO capacity, ARQ, Erlang B: each derived, then checked against simulation | [derivations-verified](https://github.com/VedaMahi321/derivations-verified) |
-| 14 | Networking | Subnetting and VLSM, longest-prefix match, OSPF shortest-path with equal-cost paths, spanning-tree port roles, ACL evaluation (CCNA topics as tested code) | [networking-fundamentals](https://github.com/VedaMahi321/networking-fundamentals) |
-| 15 | 5G core | 5G-AKA authentication (MILENAGE checked against 3GPP test vectors, RES\* and key chain), NRF registration and discovery, CAPIF API exposure (AEF, invoker, authorisation) | [5g-core-sba-sim](https://github.com/VedaMahi321/5g-core-sba-sim) |
+| 14a | Networking | Subnetting and VLSM, longest-prefix match, OSPF shortest-path with equal-cost paths, spanning-tree port roles, ACL evaluation (CCNA topics as tested code) | [networking-fundamentals](https://github.com/VedaMahi321/networking-fundamentals) |
+| 14b | 5G core | 5G-AKA authentication (MILENAGE checked against 3GPP test vectors, RES\* and key chain), NRF registration and discovery, CAPIF API exposure (AEF, invoker, authorisation) | [5g-core-sba-sim](https://github.com/VedaMahi321/5g-core-sba-sim) |
 
 **Now working on:** radar perception quality as a base for sensing applications, and 6G integrated sensing and communication.
 
@@ -46,7 +46,7 @@ each step below is a real jump in depth, not a rename of the one before.
 | 60 | Massive MIMO | Channel hardening, favourable propagation, pilot contamination, beam training | planned |
 | 65 | Waveforms under Doppler | OFDM inter-carrier interference analysis, OTFS, delay-Doppler channel estimation | planned |
 | 70 | MAC and scheduling | ALOHA and CSMA throughput proofs, proportional-fair scheduling, HARQ with soft combining | planned |
-| 75 | Networks and core | Jackson queueing networks, TCP throughput model; 5G core procedures and routing started early (levels 14-15) | partly done: [5g-core-sba-sim](https://github.com/VedaMahi321/5g-core-sba-sim), [networking-fundamentals](https://github.com/VedaMahi321/networking-fundamentals) |
+| 75 | Networks and core | Jackson queueing networks, TCP throughput model; 5G core procedures and routing started early (levels 14a-14b) | partly done: [5g-core-sba-sim](https://github.com/VedaMahi321/5g-core-sba-sim), [networking-fundamentals](https://github.com/VedaMahi321/networking-fundamentals) |
 | 80 | Sparse recovery | Compressed sensing, OMP, LASSO, recovery guarantees, sparse radar imaging | planned |
 | 85 | Learning for signals | Deep unfolding (LISTA), learned detectors against their model-based baselines | planned |
 | 90 | DSP hardware | Fixed-point error analysis, CIC and half-band decimators in Verilog, bit-exact checks | planned |
