@@ -11,7 +11,7 @@ numerically, or bit-exact comparisons run on each push.
 |---|---|---|---|
 | 1 | Embedded basics | Arduino and IoT projects in my B.E.: saline-level monitor, greenhouse controller, IoT 3D printer | B.E. projects |
 | 2 | Sensors and instrumentation | Geiger-Müller radiation meter; CanSat-style satellite prototype for atmospheric data | B.E. projects |
-| 3 | Flight hardware | GPS trail tracker on a MultiWii flight controller; drone flight-controller and embedded product work in industry | industry, B.E. |
+| 3 | Flight hardware | GPS trail tracker on a MultiWii flight controller | B.E. project |
 | 4 | Biosignals | EEG-controlled prosthetic hand, Tamil Nadu SIP 2022 finalist | SIP 2022 |
 | 5 | Image processing | Rotation and registration, spatial filters, Wiener restoration, CT back-projection; hyperspectral band selection | [HW1](https://github.com/VedaMahi321/MTech-SPML-Homework1-ImageRotation) · [HW2](https://github.com/VedaMahi321/MTech-SPML-Homework2-ImageProcessing_HW2_Filters) · [HW4](https://github.com/VedaMahi321/mtech-spml-image-processing-homework4) · [SpectralSentinel](https://github.com/VedaMahi321/SpectralSentinel) |
 | 6 | DSP foundations | 17 topics from sampling and the FFT to CFAR, MUSIC, OFDM, Kalman, LMS/RLS and the CRLB, in Python and MATLAB, each with numeric checks | [signal-processing-from-scratch](https://github.com/VedaMahi321/signal-processing-from-scratch) |
