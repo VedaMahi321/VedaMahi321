@@ -34,7 +34,7 @@ each step below is a real jump in depth, not a rename of the one before.
 |---|---|---|---|
 | 15 | Spectral estimation | Periodogram, Welch, Blackman-Tukey, AR (Yule-Walker, Burg), Capon; bias and variance derived and measured | done: [spectral-estimation](https://github.com/VedaMahi321/spectral-estimation) |
 | 20 | Array processing | MVDR and LCMV beamforming, MUSIC, root-MUSIC, ESPRIT, compared against the Cramér-Rao bound | done: [array-processing](https://github.com/VedaMahi321/array-processing) |
-| 25 | Channel coding | Hamming, convolutional codes with Viterbi, LDPC with belief propagation; BER against union and Shannon bounds | planned |
+| 25 | Channel coding | Hamming, convolutional codes with Viterbi, LDPC with belief propagation; BER against union and Shannon bounds | done: [channel-coding](https://github.com/VedaMahi321/channel-coding) |
 | 30 | Synchronisation | Costas loop and PLL design, Gardner timing recovery, carrier and timing Cramér-Rao bounds | planned |
 | 35 | MIMO detection | ZF, MMSE, SIC and sphere decoding; diversity order derived and measured | planned |
 | 40 | Radar waveforms | Ambiguity function, LFM, Barker and polyphase codes, pulse compression, range-Doppler coupling | planned |
