@@ -22,7 +22,34 @@ numerically, or bit-exact comparisons run on each push.
 | 11 | System simulation | City-scale study on a real Mangaluru map: forward radar alone vs radar plus C-V2X sidelink, with a MAC-layer model | [mangaluru-v2x-sim](https://github.com/VedaMahi321/mangaluru-v2x-sim) |
 | 12 | Field system | Radar-camera warning system for motorcycles: TI 77 GHz radar, camera, Raspberry Pi 5 on a Royal Enfield Himalayan; more than ten road sessions including highway and night; warning only (SAE Level 0). Shown at India Mobile Congress 2026 (IMC Premier, Top 108) | code not public |
 | 13 | Theory, proved and checked | CFAR false-alarm laws, Swerling detection, Cramér-Rao bounds for range, Doppler and angle, EKF consistency (NEES/NIS), water-filling and MIMO capacity, ARQ, Erlang B: each derived, then checked against simulation | [derivations-verified](https://github.com/VedaMahi321/derivations-verified) |
-| 14 | Current research | Radar perception quality as a base for sensing applications, and 6G integrated sensing and communication | in progress |
+
+**Now working on:** radar perception quality as a base for sensing applications, and 6G integrated sensing and communication.
+
+## Roadmap to level 100
+
+Each level gets its own repository with derivations, code and tests, built in this order. Levels in between are skipped on purpose:
+each step below is a real jump in depth, not a rename of the one before.
+
+| Level | Area | What it will contain | Status |
+|---|---|---|---|
+| 15 | Spectral estimation | Periodogram, Welch, Blackman-Tukey, AR (Yule-Walker, Burg), Capon; bias and variance derived and measured | done: [spectral-estimation](https://github.com/VedaMahi321/spectral-estimation) |
+| 20 | Array processing | MVDR and LCMV beamforming, MUSIC, root-MUSIC, ESPRIT, compared against the Cramér-Rao bound | planned |
+| 25 | Channel coding | Hamming, convolutional codes with Viterbi, LDPC with belief propagation; BER against union and Shannon bounds | planned |
+| 30 | Synchronisation | Costas loop and PLL design, Gardner timing recovery, carrier and timing Cramér-Rao bounds | planned |
+| 35 | MIMO detection | ZF, MMSE, SIC and sphere decoding; diversity order derived and measured | planned |
+| 40 | Radar waveforms | Ambiguity function, LFM, Barker and polyphase codes, pulse compression, range-Doppler coupling | planned |
+| 45 | Radar imaging | SAR range-Doppler and back-projection imaging, resolution and sidelobes | planned |
+| 50 | Multi-target tracking | GNN, JPDA and the PHD filter, scored with OSPA | planned |
+| 55 | Nonlinear filtering | UKF and particle filter against the EKF, posterior Cramér-Rao bound | planned |
+| 60 | Massive MIMO | Channel hardening, favourable propagation, pilot contamination, beam training | planned |
+| 65 | Waveforms under Doppler | OFDM inter-carrier interference analysis, OTFS, delay-Doppler channel estimation | planned |
+| 70 | MAC and scheduling | ALOHA and CSMA throughput proofs, proportional-fair scheduling, HARQ with soft combining | planned |
+| 75 | Networks and core | Jackson queueing networks, shortest-path routing, TCP throughput model | planned |
+| 80 | Sparse recovery | Compressed sensing, OMP, LASSO, recovery guarantees, sparse radar imaging | planned |
+| 85 | Learning for signals | Deep unfolding (LISTA), learned detectors against their model-based baselines | planned |
+| 90 | DSP hardware | Fixed-point error analysis, CIC and half-band decimators in Verilog, bit-exact checks | planned |
+| 95 | Over-the-air measurement | Open measurement scripts and data for SDR links: channel, CFO and noise statistics | planned |
+| 100 | Sensing and communication | Reproducing published integrated sensing and communication results from the open literature, end to end | planned |
 
 ## Education
 
