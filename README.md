@@ -13,7 +13,7 @@ I work on radar perception and 6G integrated sensing and communication (ISAC), a
 ### Public projects
 | Repo | What it is |
 |---|---|
-| [signal-processing-from-scratch](https://github.com/VedaMahi321/signal-processing-from-scratch) | 14 self-checking DSP topics, FFT to FMCW radar, CFAR, MUSIC, OFDM, Kalman, CRLB (Python + MATLAB) |
+| [signal-processing-from-scratch](https://github.com/VedaMahi321/signal-processing-from-scratch) | 17 self-checking DSP topics, FFT to FMCW radar, CFAR, MUSIC, OFDM, Kalman, LMS/RLS, CFO, CRLB (Python + MATLAB) |
 | [pluto-v2v-link](https://github.com/VedaMahi321/pluto-v2v-link) | Two-node V2V data link on ADALM-PLUTO SDRs (Python) |
 | [mangaluru-v2x-sim](https://github.com/VedaMahi321/mangaluru-v2x-sim) | City-scale radar vs V2X conflict-warning simulation (MATLAB) |
 | [SpectralSentinel](https://github.com/VedaMahi321/SpectralSentinel) | Hyperspectral band selection and target detection (MATLAB) |
