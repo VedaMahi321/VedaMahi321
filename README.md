@@ -1,8 +1,9 @@
 # Veda Prakash Mohanarangan
 
-M.Tech, Signal Processing and Machine Learning, NITK Surathkal (guide: Dr. B. S. Raghavendra).
-I build sensing systems, radar and wireless, and test them on real hardware. Every public repo
-here checks itself: tests or bit-exact comparisons run on each push.
+Signal processing and wireless engineer. I work on radar sensing, the wireless physical layer and
+integrated sensing and communication (ISAC), and I like taking an idea from the derivation to code,
+to hardware, to a road test. Every public repo here checks itself: tests, derivations checked
+numerically, or bit-exact comparisons run on each push.
 
 ## From the basics to now
 
@@ -21,6 +22,10 @@ here checks itself: tests or bit-exact comparisons run on each push.
 | 11 | System simulation | City-scale study on a real Mangaluru map: forward radar alone vs radar plus C-V2X sidelink, with a MAC-layer model | [mangaluru-v2x-sim](https://github.com/VedaMahi321/mangaluru-v2x-sim) |
 | 12 | Field system | Radar-camera warning system for motorcycles: TI 77 GHz radar, camera, Raspberry Pi 5 on a Royal Enfield Himalayan; more than ten road sessions including highway and night; warning only (SAE Level 0). Shown at India Mobile Congress 2026 (IMC Premier, Top 108) | code not public |
 | 13 | Current research | Radar perception quality as a base for sensing applications, and 6G integrated sensing and communication | in progress |
+
+## Education
+
+M.Tech, Signal Processing and Machine Learning, NITK Surathkal (2025 to 2027) · B.E., Anna University
 
 ## Tools
 
