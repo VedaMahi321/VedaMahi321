@@ -24,6 +24,7 @@ numerically, or bit-exact comparisons run on each push.
 | 13 | Theory, proved and checked | CFAR false-alarm laws, Swerling detection, Cramér-Rao bounds for range, Doppler and angle, EKF consistency (NEES/NIS), water-filling and MIMO capacity, ARQ, Erlang B: each derived, then checked against simulation | [derivations-verified](https://github.com/VedaMahi321/derivations-verified) |
 | 14a | Networking | Subnetting and VLSM, longest-prefix match, OSPF shortest-path with equal-cost paths, spanning-tree port roles, ACL evaluation (CCNA topics as tested code) | [networking-fundamentals](https://github.com/VedaMahi321/networking-fundamentals) |
 | 14b | 5G core | 5G-AKA authentication (MILENAGE checked against 3GPP test vectors, RES\* and key chain), NRF registration and discovery, CAPIF API exposure (AEF, invoker, authorisation) | [5g-core-sba-sim](https://github.com/VedaMahi321/5g-core-sba-sim) |
+| 14c | Antennas | 28 GHz inset-fed microstrip patch: cavity-model design checked against Balanis, 1xN array steering, grating-lobe and scan-loss model; HFSS match of -31 dB at 28.02 GHz | [mmwave-patch-antenna-28ghz](https://github.com/VedaMahi321/mmwave-patch-antenna-28ghz) |
 
 **Now working on:** radar perception quality as a base for sensing applications, and 6G integrated sensing and communication.
 
@@ -59,7 +60,7 @@ M.Tech, Signal Processing and Machine Learning, NITK Surathkal (2025 to 2027) ·
 
 ## Tools
 
-Python (NumPy, SciPy, pytest) · MATLAB (5G, Radar, Automated Driving toolboxes) · Verilog · Vivado · Icarus ·
+Python (NumPy, SciPy, pytest) · MATLAB (5G, Radar, Automated Driving toolboxes) · Verilog · Vivado · Icarus · Ansys HFSS ·
 ADALM-PLUTO / pyadi-iio · TI mmWave (IWR1843, AWRL1432) · Raspberry Pi · Linux · LaTeX · Git and GitHub Actions
 
 ## Contact
