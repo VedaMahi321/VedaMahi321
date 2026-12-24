@@ -10,6 +10,7 @@ numerically, or bit-exact comparisons run on each push.
 | Level | Area | What I built | Where |
 |---|---|---|---|
 | 1 | Embedded basics | Arduino and IoT projects in my B.E.: saline-level monitor, greenhouse controller, IoT 3D printer | B.E. projects |
+| 1b | Firmware building blocks | C11 lock-free SPSC ring buffer, CRCs in the Rocksoft model (11 presets against published check values, burst-error detection), Q15/Q31 fixed point within 0.5 LSB, debouncer, COBS framing, PID with anti-windup; run under AddressSanitizer and ThreadSanitizer, cross-checked against independent Python and MATLAB models | [embedded-fundamentals](https://github.com/VedaMahi321/embedded-fundamentals) |
 | 2 | Sensors and instrumentation | Geiger-Müller radiation meter; CanSat-style satellite prototype for atmospheric data | B.E. projects |
 | 3 | Flight hardware | GPS trail tracker on a MultiWii flight controller | B.E. project |
 | 4 | Biosignals | EEG-controlled prosthetic hand, Tamil Nadu SIP 2022 finalist | SIP 2022 |
