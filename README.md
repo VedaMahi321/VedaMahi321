@@ -42,7 +42,7 @@ each step below is a real jump in depth, not a rename of the one before.
 | 25 | Channel coding | Hamming, convolutional codes with Viterbi, LDPC with belief propagation; BER against union and Shannon bounds | done: [channel-coding](https://github.com/VedaMahi321/channel-coding) |
 | 30 | Synchronisation | Carrier frequency ML at the Cramér-Rao bound, second-order PLL and Costas loop, Gardner and Oerder-Meyr timing, m-sequence frame sync with a set false-alarm rate | done: [synchronisation](https://github.com/VedaMahi321/synchronisation) |
 | 35 | MIMO detection | ZF, MMSE, SIC and sphere decoding; diversity order derived and measured | done: [mimo-detection](https://github.com/VedaMahi321/mimo-detection) |
-| 40 | Radar waveforms | Ambiguity function, LFM, Barker and polyphase codes, pulse compression, range-Doppler coupling | planned |
+| 40 | Radar waveforms | Ambiguity function, LFM, Barker and polyphase codes, pulse compression, range-Doppler coupling | done: [radar-waveforms](https://github.com/VedaMahi321/radar-waveforms) |
 | 45 | Radar imaging | SAR range-Doppler and back-projection imaging, resolution and sidelobes | planned |
 | 50 | Multi-target tracking | GNN, JPDA and the PHD filter, scored with OSPA | planned |
 | 55 | Nonlinear filtering | UKF and particle filter against the EKF, posterior Cramér-Rao bound | planned |
