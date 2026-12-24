@@ -26,6 +26,7 @@ numerically, or bit-exact comparisons run on each push.
 | 14b | 5G core | 5G-AKA authentication (MILENAGE checked against 3GPP test vectors, RES\* and key chain), NRF registration and discovery, CAPIF API exposure (AEF, invoker, authorisation) | [5g-core-sba-sim](https://github.com/VedaMahi321/5g-core-sba-sim) |
 | 14c | Antennas | 28 GHz inset-fed microstrip patch: cavity-model design checked against Balanis, 1xN array steering, grating-lobe and scan-loss model; HFSS match of -31 dB at 28.02 GHz; periodic-stub tile simulated in openEMS with closed-form, mesh and port checks | [mmwave-patch-antenna-28ghz](https://github.com/VedaMahi321/mmwave-patch-antenna-28ghz) |
 | 14d | 6G ISAC system | End-to-end network sensing on the NVIDIA Aerial ISAC SDK: SRS from unsynchronised UEs to range-Doppler, bistatic positions, Kalman tracking, fusion with a null test, sensing-aided beams and blockage prediction, privacy-controlled core exposure (simulation, scored against truth) | [senseloop](https://github.com/VedaMahi321/senseloop) |
+| 14e | Radar host tools | Python host library for TI mmWave boards: frame and TLV parsing from public TI documents, stream resync, record and replay, CLI control tested against a simulated board, textbook EKF/GNN tracker with NEES/NIS checks | [mmw-host](https://github.com/VedaMahi321/mmw-host) |
 
 **Now working on:** radar perception quality as a base for sensing applications, and 6G integrated sensing and communication.
 
@@ -40,7 +41,7 @@ each step below is a real jump in depth, not a rename of the one before.
 | 20 | Array processing | MVDR and LCMV beamforming, MUSIC, root-MUSIC, ESPRIT, compared against the Cramér-Rao bound | done: [array-processing](https://github.com/VedaMahi321/array-processing) |
 | 25 | Channel coding | Hamming, convolutional codes with Viterbi, LDPC with belief propagation; BER against union and Shannon bounds | done: [channel-coding](https://github.com/VedaMahi321/channel-coding) |
 | 30 | Synchronisation | Carrier frequency ML at the Cramér-Rao bound, second-order PLL and Costas loop, Gardner and Oerder-Meyr timing, m-sequence frame sync with a set false-alarm rate | done: [synchronisation](https://github.com/VedaMahi321/synchronisation) |
-| 35 | MIMO detection | ZF, MMSE, SIC and sphere decoding; diversity order derived and measured | planned |
+| 35 | MIMO detection | ZF, MMSE, SIC and sphere decoding; diversity order derived and measured | done: [mimo-detection](https://github.com/VedaMahi321/mimo-detection) |
 | 40 | Radar waveforms | Ambiguity function, LFM, Barker and polyphase codes, pulse compression, range-Doppler coupling | planned |
 | 45 | Radar imaging | SAR range-Doppler and back-projection imaging, resolution and sidelobes | planned |
 | 50 | Multi-target tracking | GNN, JPDA and the PHD filter, scored with OSPA | planned |
