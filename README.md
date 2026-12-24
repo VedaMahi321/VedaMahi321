@@ -15,6 +15,7 @@ numerically, or bit-exact comparisons run on each push.
 | 3 | Flight hardware | GPS trail tracker on a MultiWii flight controller | B.E. project |
 | 4 | Biosignals | EEG-controlled prosthetic hand, Tamil Nadu SIP 2022 finalist | SIP 2022 |
 | 5 | Hyperspectral imaging | Band selection for camouflaged-target detection: Fisher criterion, Jeffries-Matusita distance, greedy and multiobjective selection, with a MATLAB GUI | [SpectralSentinel](https://github.com/VedaMahi321/SpectralSentinel) |
+| 5b | Computer vision geometry | Pinhole camera, normalised DLT homography, Zhang calibration, 8-point fundamental matrix, essential-matrix pose with cheirality, triangulation and RANSAC, each recovered against ground truth in Python and base MATLAB | [computer-vision-from-scratch](https://github.com/VedaMahi321/computer-vision-from-scratch) |
 | 6 | DSP foundations | 17 topics from sampling and the FFT to CFAR, MUSIC, OFDM, Kalman, LMS/RLS and the CRLB, in Python and MATLAB, each with numeric checks | [signal-processing-from-scratch](https://github.com/VedaMahi321/signal-processing-from-scratch) |
 | 7 | DSP in hardware | FIR, pipelined CORDIC and NCO in Verilog, bit-exact against Python models, placed and routed on an Artix-7 | [verilog-dsp-cores](https://github.com/VedaMahi321/verilog-dsp-cores) |
 | 8 | Radar signal processing | 77 GHz TDM-MIMO FMCW chain: ADC cube, range-Doppler, 2-D CFAR, angle with motion compensation, Kalman tracking | [fmcw-radar-pipeline](https://github.com/VedaMahi321/fmcw-radar-pipeline) |
