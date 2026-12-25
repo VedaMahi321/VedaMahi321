@@ -48,7 +48,7 @@ each step below is a real jump in depth, not a rename of the one before.
 | 35 | MIMO detection | ZF, MMSE, SIC and sphere decoding; diversity order derived and measured | done: [mimo-detection](https://github.com/VedaMahi321/mimo-detection) |
 | 40 | Radar waveforms | Ambiguity function, LFM, Barker and polyphase codes, pulse compression, range-Doppler coupling | done: [radar-waveforms](https://github.com/VedaMahi321/radar-waveforms) |
 | 45 | Radar imaging | Stripmap SAR: range compression, range-Doppler algorithm with RCMC and backprojection; range and azimuth resolution within 1% of theory, PSLR −13.26 dB, RDA matches backprojection | [sar-imaging](https://github.com/VedaMahi321/sar-imaging) (done) |
-| 50 | Multi-target tracking | GNN, JPDA and the PHD filter, scored with OSPA | planned |
+| 50 | Multi-target tracking | Kalman (NEES/NIS), alpha-beta closed form, Hungarian, GOSPA, PDAF and JPDA checked against brute force and hand cases; JPDA vs GNN on crossing targets in clutter | [multi-target-tracking](https://github.com/VedaMahi321/multi-target-tracking) (done; PHD filter still to come) |
 | 55 | Nonlinear filtering | UKF and particle filter against the EKF, posterior Cramér-Rao bound | planned |
 | 60 | Massive MIMO | Channel hardening, favourable propagation, pilot contamination, beam training | planned |
 | 65 | Waveforms under Doppler | OFDM inter-carrier interference analysis, OTFS, delay-Doppler channel estimation | planned |
