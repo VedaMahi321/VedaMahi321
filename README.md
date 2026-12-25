@@ -54,7 +54,7 @@ each step below is a real jump in depth, not a rename of the one before.
 | 65 | Waveforms under Doppler | OFDM inter-carrier interference analysis, OTFS, delay-Doppler channel estimation | planned |
 | 70 | MAC and scheduling | ALOHA and CSMA throughput proofs, proportional-fair scheduling, HARQ with soft combining | planned |
 | 75 | Networks and core | Jackson queueing networks, TCP throughput model; 5G core procedures and routing started early (levels 14a-14b) | partly done: [5g-core-sba-sim](https://github.com/VedaMahi321/5g-core-sba-sim), [networking-fundamentals](https://github.com/VedaMahi321/networking-fundamentals) |
-| 80 | Sparse recovery | Compressed sensing, OMP, LASSO, recovery guarantees, sparse radar imaging | planned |
+| 80 | Sparse recovery | Welch bound, OMP under the coherence guarantee, basis pursuit (ADMM) against exact search, LASSO by ISTA/FISTA with KKT checks, recovery rate against sparsity | [sparse-recovery](https://github.com/VedaMahi321/sparse-recovery) (done; sparse radar imaging still to come) |
 | 85 | Learning for signals | Deep unfolding (LISTA), learned detectors against their model-based baselines | planned |
 | 90 | DSP hardware | Fixed-point error analysis, CIC and half-band decimators in Verilog, bit-exact checks | planned |
 | 95 | Over-the-air measurement | Open measurement scripts and data for SDR links: channel, CFO and noise statistics | planned |
